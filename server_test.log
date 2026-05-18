@@ -1,0 +1,44 @@
+
+> youthnic-ai-studio-first@0.0.0 dev
+> tsx --env-file=.env server.ts
+
+[Startup] .env loaded from disk
+[Startup] CWD: C:\Users\shukl\Desktop\Ai Fashion Studio
+[Startup] GEMINI_API_KEY loaded: AIzaSyBiaFuE... (39 chars)
+Server running on http://localhost:1010
+[Gemini Proxy] key=AIzaSyBiaFuEKT... len=39 hex_start=41497a615379426961467545 model=gemini-2.0-flash-exp
+[Gemini Proxy] Error 404: {
+  "code": 404,
+  "message": "models/gemini-2.0-flash-exp is not found for API version v1beta, or is not supported for generateContent. Call ModelService.ListModels to see the list of available models and their supported methods.",
+  "status": "NOT_FOUND"
+}
+[Gemini Proxy] key=AIzaSyBiaFuEKT... len=39 hex_start=41497a615379426961467545 model=gemini-3-pro-image-preview
+[Gemini Proxy] key=AIzaSyBiaFuEKT... len=39 hex_start=41497a615379426961467545 model=gemini-3-pro-image-preview
+[Gemini Proxy] key=AIzaSyBiaFuEKT... len=39 hex_start=41497a615379426961467545 model=gemini-3-pro-image-preview
+[Gemini Proxy] key=AIzaSyBiaFuEKT... len=39 hex_start=41497a615379426961467545 model=gemini-3-pro-image-preview
+[Gemini Proxy] key=AIzaSyBiaFuEKT... len=39 hex_start=41497a615379426961467545 model=gemini-3-pro-image-preview
+[Gemini Proxy] key=AIzaSyBiaFuEKT... len=39 hex_start=41497a615379426961467545 model=gemini-3-pro-image-preview
+[Gemini Proxy] key=AIzaSyBiaFuEKT... len=39 hex_start=41497a615379426961467545 model=gemini-3-pro-image-preview
+[Gemini Proxy] key=AIzaSyBiaFuEKT... len=39 hex_start=41497a615379426961467545 model=gemini-3-pro-image-preview
+[Gemini Proxy] key=AIzaSyBiaFuEKT... len=39 hex_start=41497a615379426961467545 model=gemini-3-pro-image-preview
+[Gemini Proxy] key=AIzaSyBiaFuEKT... len=39 hex_start=41497a615379426961467545 model=gemini-3-pro-image-preview
+[Gemini Proxy] key=AIzaSyBiaFuEKT... len=39 hex_start=41497a615379426961467545 model=gemini-3-pro-image-preview
+[Gemini Proxy] key=AIzaSyBiaFuEKT... len=39 hex_start=41497a615379426961467545 model=gemini-3-pro-image-preview
+[Gemini Proxy] key=AIzaSyBiaFuEKT... len=39 hex_start=41497a615379426961467545 model=gemini-3-pro-image-preview
+[Gemini Proxy] key=AIzaSyBiaFuEKT... len=39 hex_start=41497a615379426961467545 model=gemini-3-pro-image-preview
+[Gemini Proxy] key=AIzaSyBiaFuEKT... len=39 hex_start=41497a615379426961467545 model=gemini-3-pro-image-preview
+[2m3:51:00 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/components/PromptPanel.tsx, /App.tsx[22m
+[2m3:51:08 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/components/PromptPanel.tsx, /App.tsx[22m
+[2m3:51:25 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/App.tsx, /components/PromptPanel.tsx[22m
+[2m3:51:46 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/App.tsx, /components/EditModal.tsx[22m
+[2m3:52:12 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/App.tsx, /components/EditModal.tsx[22m
+[2m3:52:18 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/App.tsx, /components/HistoryPanel.tsx[22m
+[2m3:52:23 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/components/Gallery.tsx[22m
+[2m3:52:31 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/components/Gallery.tsx[22m
+[2m3:52:38 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/components/Gallery.tsx[22m
+[2m3:52:43 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/components/HistoryPanel.tsx[22m
+[2m3:52:54 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/components/HistoryPanel.tsx[22m
+[2m3:53:03 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/components/HistoryPanel.tsx[22m
+[2m3:53:17 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/components/PromptPanel.tsx[22m
+[2m3:53:49 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/components/PromptPanel.tsx[22m
+[2m3:54:48 PM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/components/AdminPage.tsx[22m

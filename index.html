@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Youthnic AI Fashion Studio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+              serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            },
+            colors: {
+              cream: {
+                50:  'var(--cream-50)',
+                100: 'var(--cream-100)',
+                200: 'var(--cream-200)',
+                300: 'var(--cream-300)',
+              },
+              gold: {
+                50:  '#faf8f5',
+                100: '#f0ebe3',
+                200: '#e0d4c4',
+                300: '#c9a96e',
+                400: '#b8945f',
+                500: '#a07840',
+              },
+              ink: {
+                50:  'var(--ink-50)',
+                100: 'var(--ink-100)',
+                200: 'var(--ink-200)',
+                300: 'var(--ink-300)',
+                400: 'var(--ink-400)',
+                500: 'var(--ink-500)',
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      /* ── Light theme (default) ───────────────────── */
+      :root {
+        --cream-50:  #fafaf9;
+        --cream-100: #f5f5f4;
+        --cream-200: #e7e5e4;
+        --cream-300: #d6d3d1;
+        --ink-50:    #78716c;
+        --ink-100:   #57534e;
+        --ink-200:   #44403c;
+        --ink-300:   #292524;
+        --ink-400:   #1c1917;
+        --ink-500:   #0c0a09;
+      }
+
+      /* ── Dark theme ──────────────────────────────── */
+      html.dark {
+        --cream-50:  #111111;
+        --cream-100: #1a1a1a;
+        --cream-200: #252525;
+        --cream-300: #333333;
+        --ink-50:    #6b7280;
+        --ink-100:   #9ca3af;
+        --ink-200:   #b5b5b5;
+        --ink-300:   #d4d4d4;
+        --ink-400:   #f0f0f0;
+        --ink-500:   #fafafa;
+        color-scheme: dark;
+      }
+
+      /* Dark mode: white cards → dark cards */
+      html.dark .bg-white                   { background-color: #1c1c1c; }
+      html.dark .bg-white\/60               { background-color: rgba(28,28,28,0.6); }
+      html.dark .bg-white\/80               { background-color: rgba(28,28,28,0.8); }
+      html.dark .bg-white\/90               { background-color: rgba(28,28,28,0.9); }
+      html.dark .hover\:bg-white:hover      { background-color: #222; }
+      html.dark .hover\:bg-cream-50:hover   { background-color: #1a1a1a; }
+      /* Dark mode: ink-400 BG stays dark (used for primary buttons) */
+      html.dark .bg-ink-400                 { background-color: #2a2a2a; }
+      html.dark .bg-ink-500                 { background-color: #1a1a1a; }
+      html.dark .hover\:bg-ink-500:hover    { background-color: #333; }
+      html.dark .hover\:bg-ink-400:hover    { background-color: #333; }
+      html.dark .border-ink-400             { border-color: #333; }
+      /* Login page dark */
+      html.dark .bg-\[\#0a0a0a\]           { background-color: #080808; }
+      html.dark .bg-\[\#1a1a1a\]           { background-color: #1a1a1a; }
+
+      /* ── Base ────────────────────────────────────── */
+      body {
+        font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+        background-color: var(--cream-50);
+        color: var(--ink-400);
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        transition: background-color 0.3s ease, color 0.3s ease;
+      }
+      html { scroll-behavior: smooth; }
+      .no-scrollbar::-webkit-scrollbar  { display: none; }
+      .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+      ::-webkit-scrollbar               { width: 5px; height: 5px; }
+      ::-webkit-scrollbar-track         { background: transparent; }
+      ::-webkit-scrollbar-thumb         { background: var(--cream-300); border-radius: 3px; }
+      ::-webkit-scrollbar-thumb:hover   { background: var(--ink-50); }
+
+      /* Smooth colour transitions everywhere */
+      *, *::before, *::after {
+        transition-property: color, background-color, border-color, fill, stroke, opacity, box-shadow, transform;
+        transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+        transition-duration: 200ms;
+      }
+      ::selection        { background-color: #c9a96e33; color: var(--ink-400); }
+      *:focus-visible    { outline: 2px solid #c9a96e; outline-offset: 2px; }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://esm.sh/@google/genai@^1.40.0",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "jszip": "https://esm.sh/jszip@3.10.1",
+    "file-saver": "https://esm.sh/file-saver@2.0.5"
+  }
+}
+</script>
+</head>
+  <body class="bg-cream-50 antialiased">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
